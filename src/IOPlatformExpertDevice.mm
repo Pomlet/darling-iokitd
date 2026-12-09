@@ -63,7 +63,8 @@ static NSDictionary* platformProperties()
 		memset(&identity, 0, sizeof(identity));
 	}
 
-	properties[@"manufacturer"] = deviceTreeString("Apple Inc.");
+	// the platform is Darling's, not Apple hardware
+	properties[@"manufacturer"] = deviceTreeString("Darling");
 
 	// the model is what sysctl hw.model reports, as on macOS
 	std::string model = sysctlString("hw.model");
